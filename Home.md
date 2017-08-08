@@ -1,6 +1,6 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.0.1  
-Status: Suspended -> No new features are in development  
+Current Version: 1.2.0  
+Status: Active -> New features and updates are in development  
 
 ***
 
@@ -15,21 +15,33 @@ Status: Suspended -> No new features are in development
 
 ## Description
 
-ActiveTime is a simple playtime logging plugin that keeps track of specified players active time on the server and provides a rank system to show the most active players. Unlike many other plugins that do the same, ActiveTime does not run multiple tasks and other processes that eat up huge amounts of memory - so you're free to log your non-laggy active time as you please!
+ActiveTime is a simple playtime logger that keeps track of a players activity while on your server. Here's just a few of the things that ActiveTime is capable of:
+
+* Logs players activetime based on permission
+* Keeps an overall log **and** daily logs
+* Allows Milestones to be created for time-based rewards
+* Runs nearly all operations async, saving precious server resources
 
 ***
 
 ## Nucleus Integration
+If [Nucleus](http://nucleuspowered.org) is installed, ActiveTime will also:
+* Filter out a players activetime from afktime
+* Stores **both** activetime and afktime statistics
+* Enables Nucleus Tokens `{{activetime}}` and `{{afktime}}`
 
-If your server uses Nucleus, ActiveTime will stop logging a player's time when the player is AFK, and likewise resume logging time when they return.
-
-[Learn more about Nucleus](http://nucleuspowered.org)
+***
 
 ## Installation
+To install ActiveTime, simply upload the latest version (link above) into your mods directory and you're good to go! ActiveTime will automatically start tracking players with the permission `activetime.log.base`.
 
-Upload ActiveTime into your `mods` directory and you're good to go! ActiveTime will automatically start tracking players with the permission `activetime.log`. If a player has just received the permission while online, ask them to relog so they will be added to the cache.
+The command `/atime check [user]` will check the sender's time or `[user]`'s time, if included. The permission `activetime.check.base` is required for this command, while `activetime.check.other` is required to check another player's time.
 
-If you'd like to customize things a bit more to your needs, check out the Configuration page below.
+## Updates
+In future updates, ActiveTime will be able to:
+
+* Display a rank of the most active players on the server
+* Perform statistic operations on available log files
 
 ## Wiki Pages
 
