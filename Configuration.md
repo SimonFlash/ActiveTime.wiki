@@ -1,5 +1,5 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.0  
+Current Version: 1.2.1  
 Status: Active -> New features and updates are in development  
 
 ***
@@ -11,14 +11,27 @@ ActiveTimes configuration contains two primary files: `activetime.core` in the m
 ## activetime.core
 The core configuration file for ActiveTime containing the main settings.
 
-#### config -> milestone-interval=int
-The interval in seconds between milestone checks.
+### intervals {}
 
-#### config -> save-interval=int
-The interval in seconds between saving the cache.
+#### limit=int
+The interval in seconds between playtime limit checks. This task is used to check if players have surpassed their playtime for the given day as set using the `playtime` option. For example, a limit of 1 hour (3600 seconds) can be set with LuckPerms with `lp user <player> meta set playtime 3600`. If you are not limiting time for any players, it is recommended to disable this task (set to `-1`).
 
-#### config -> update-interval=int
-The interval in seconds between updating the cache.
+#### milestone=int
+The interval in seconds between milestone checks. This task is used to check milestones that exist in `milestones.conf` (see below). If you are not using any milestones, it is recommended to disable this task (set to `-1`).
+
+#### save=int
+The interval in seconds between saving the cache. This task is used to save cached times to the appropriate log files. It is also used for updating the leaderboard and may not be disabled.
+
+#### update=int
+The interval in seconds between updating the cache. This task is used to check all of the online players for activity and store data in a temporary cache. This information is not saved to a file until the save task runs, so server crashes may cause cached data to be lost. This task may not be disabled.
+
+### leaderboard {}
+
+#### default=int
+The default response size of leaderboard requests.
+
+#### maximum=int
+The maximum response size of leaderboard requests.
 
 ## milestones.conf
 Holds milestones for player's activetime. The name of the milestone is the node key and is used as a unique identifier in error messages. If a milestone is added after a player has passed the required time, the milestone will be given to them when the next check is made.
