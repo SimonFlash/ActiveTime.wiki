@@ -1,5 +1,5 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.0  
+Current Version: 1.2.1  
 Status: Active -> New features and updates are in development  
 
 ***
@@ -20,7 +20,11 @@ ActiveTime is a simple playtime logger that keeps track of a players activity wh
 * Logs players activetime based on permission
 * Keeps an overall log **and** daily logs
 * Allows Milestones to be created for time-based rewards
+* Generate ActiveTime Reports to analyze user's activity
+* Limit a player's allowed time on the server
 * Runs nearly all operations async, saving precious server resources
+
+For more information on what ActiveTime can do, check out the [Features](https://github.com/SimonFlash/ActiveTime/wiki/Features) page!
 
 ***
 
@@ -35,15 +39,13 @@ If [Nucleus](http://nucleuspowered.org) is installed, ActiveTime will also:
 ## Installation
 To install ActiveTime, simply upload the latest version (link above) into your mods directory and you're good to go! ActiveTime will automatically start tracking players with the permission `activetime.log.base`.
 
-The command `/atime check [user]` will check the sender's time or `[user]`'s time, if included. The permission `activetime.check.base` is required for this command, while `activetime.check.other` is required to check another player's time.
-
 ## Updates
 In future updates, ActiveTime will be able to:
 
-* Display a rank of the most active players on the server
-* Perform statistic operations on available log files
+* Analyze and generate statistics for overall server usage
 
 ## Wiki Pages
 
 [Configuration](https://github.com/SimonFlash/ActiveTime/wiki/Configuration)  
-[Documentation](https://github.com/SimonFlash/ActiveTime/wiki/Documentation)
+[Documentation](https://github.com/SimonFlash/ActiveTime/wiki/Documentation)  
+[Features](https://github.com/SimonFlash/ActiveTime/wiki/Features)
