@@ -7,7 +7,7 @@ Status: Active -> New features and updates are in development
 Not only does ActiveTime filter out AFK time for a players activity, but it also stores it as well! This allows for accurate tracking of a players activity (or lack thereof) on the server. In order to log a player's time, simply give them the permission `activetime.log.base`.
 
 ## Daily Logging
-In addition to keeping track of a player's total activity, ActiveTime also stores daily logs for each player. You're welcome to sift through them yourself if you'd like, or simply use [ActiveTime Reports](https://github.com/SimonFlash/ActiveTime/wiki/Features#Reports) below!
+In addition to keeping track of a player's total activity, ActiveTime also stores daily logs for each player. You're welcome to sift through them yourself if you'd like, or simply use [ActiveTime Reports](https://github.com/SimonFlash/ActiveTime/wiki/Features#reports) below!
 
 ## Milestones
 Milestones are used to run commands when a player reaches a certain amount of activetime. To learn how to set up milestones, take a look at the section in Configuration [here](https://github.com/SimonFlash/ActiveTime/wiki/Configuration#milestonesconf).
