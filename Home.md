@@ -1,5 +1,5 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.1  
+Current Version: 1.2.4  
 Status: Active -> New features and updates are in development  
 
 ***
@@ -33,6 +33,8 @@ If [Nucleus](http://nucleuspowered.org) is installed, ActiveTime will also:
 * Filter out a players activetime from afktime
 * Stores **both** activetime and afktime statistics
 * Enables Nucleus Tokens `{{activetime}}` and `{{afktime}}`
+
+Please ensure you are running at least v1.1.3 (1.10.2 & 1.11.2) or v1.2.0-pr1.2 (1.12.1) as an error dealing with checking a player’s AFK status on login has been fixed in these releases.
 
 ***
 
