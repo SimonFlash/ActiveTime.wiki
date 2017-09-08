@@ -1,5 +1,5 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.1  
+Current Version: 1.2.4  
 Status: Active -> New features and updates are in development  
 
 ***
