@@ -1,5 +1,5 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.4  
+Current Version: 1.3.2  
 Status: Active -> New features and updates are in development  
 
 ***
@@ -34,8 +34,6 @@ If [Nucleus](http://nucleuspowered.org) is installed, ActiveTime will also:
 * Stores **both** activetime and afktime statistics
 * Enables Nucleus Tokens `{{activetime}}` and `{{afktime}}`
 
-Please ensure you are running at least v1.1.3 (1.10.2 & 1.11.2) or v1.2.0-pr1.2 (1.12.1) as an error dealing with checking a player’s AFK status on login has been fixed in these releases.
-
 ***
 
 ## Installation
@@ -44,7 +42,9 @@ To install ActiveTime, simply upload the latest version (link above) into your m
 ## Updates
 In future updates, ActiveTime will be able to:
 
+* Use interval milestones for repeatable rewards
 * Analyze and generate statistics for overall server usage
+* Store data in a database rather than flatfile 💯 
 
 ## Wiki Pages
 
