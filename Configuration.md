@@ -1,5 +1,5 @@
 ActiveTime - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.4  
+Current Version: 1.3.1  
 Status: Active -> New features and updates are in development  
 
 ***
@@ -44,7 +44,7 @@ The command to be executed by the server when this milestone is met. Use `<playe
 
 ### Milestone Example
 This example shows a milestone that broadcasts a message requiring 5 minutes of activetime.
-```java
+```javascript
 five-minutes { //The milestone name, used in error messaging
     activetime=300 //5 minutes @ 60 seconds/min = 300 seconds
     command="broadcast <player> has been on our server for 5 minutes!" //Where <player> is replaced with the player's name
